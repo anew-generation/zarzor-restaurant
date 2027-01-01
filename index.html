@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZARZOR | زارزور</title>
+
+    <meta name="description" content="مطعم زارزور - الفلوجة. والجمر بعده حي من عام 1988.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container">
+
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="ZARZOR Restaurant Logo">
+                <span>ZARZOR</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home">الرئيسية</a>
+                <a href="#menu">قائمة الطعام</a>
+                <a href="#about">قصتنا</a>
+                <a href="#contact">اتصل بنا</a>
+                <a href="#location">موقعنا</a>
+            </nav>
+
+            <!-- LANGUAGE SWITCH -->
+            <button class="language-toggle" id="languageToggle" type="button">
+                English
+            </button>
+
+            <!-- MOBILE MENU -->
+            <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-subtitle">
+                    AUTHENTIC TASTE SINCE 1988
+                </span>
+
+                <h1>ZARZOR</h1>
+
+                <p class="hero-tagline">
+                    من عام 1988 <span>·····</span> والجمر بعده حي
+                </p>
+
+                <a href="#menu" class="hero-button">
+                    اكتشف قائمتنا
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU -->
+        <section id="menu" class="menu-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-kicker">ZARZOR MENU</span>
+                    <h2>قائمة الطعام</h2>
+                    <p>نكهات أصيلة... وشغف من عام 1988</p>
+                </div>
+
+
+                <!-- MENU CATEGORIES -->
+                <div class="menu-tabs">
+
+                    <button class="menu-tab active" data-category="breakfast">
+                        الفطور الصباحي
+                    </button>
+
+                    <button class="menu-tab" data-category="grills">
+                        المشويات
+                    </button>
+
+                    <button class="menu-tab" data-category="tandoor">
+                        دجاج التنور
+                    </button>
+
+                    <button class="menu-tab" data-category="mansaf">
+                        المناسف
+                    </button>
+
+                    <button class="menu-tab" data-category="cooking">
+                        الطبخ والطواجن
+                    </button>
+
+                    <button class="menu-tab" data-category="shawarma">
+                        الشاورما
+                    </button>
+
+                    <button class="menu-tab" data-category="drinks">
+                        المشروبات
+                    </button>
+
+                </div>
+
+
+                <!-- BREAKFAST -->
+                <div class="menu-panel active" data-panel="breakfast">
+
+                    <div class="menu-panel-heading">
+                        <h3>الفطور الصباحي</h3>
+                        <p>يومكم يبدأ من عدنا</p>
+                        <span class="menu-time">من 6:00 صباحاً إلى 11:00 صباحاً</span>
+                    </div>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card">
+                            <h4>نفر كبة سراي</h4>
+                            <span class="menu-price">6,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نفر مخلمة لحم</h4>
+                            <span class="menu-price">8,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نفر مخلمة بدون لحم</h4>
+                            <span class="menu-price">7,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نفر باقلاء بالدهن الحر</h4>
+                            <span class="menu-price">7,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نفر بيض بالدهن</h4>
+                            <span class="menu-price">5,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نفر بيض عيون</h4>
+                            <span class="menu-price">5,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نفر شوربة عدس</h4>
+                            <span class="menu-price">5,000 د.ع</span>
+                        </article>
+
+                    </div>
+                </div>
+
+
+                <!-- GRILLS -->
+                <div class="menu-panel" data-panel="grills">
+
+                    <div class="menu-panel-heading">
+                        <h3>المشويات</h3>
+                        <p>على الجمر... الطعم الأصيل</p>
+                    </div>
+
+                    <h4 class="menu-subheading">أنصاف نفر المشويات</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card">
+                            <h4>نص نفر كباب لحم</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر كباب دجاج</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر تكة لحم</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر تكة دجاج</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر معلاق</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر تشلاوي</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر قلب</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر ضلوع</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>21,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر بيض غنم</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نص نفر لية</h4>
+                            <div class="menu-prices">
+                                <span>شخص واحد: <b>18,000</b></span>
+                                <span>شخصين: <b>20,000</b></span>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <h4 class="menu-subheading">الشيش</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>شيش كباب لحم</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش كباب دجاج</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش تكة لحم</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش تكة دجاج</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش معلاق</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش جلاوي</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش بيض غنم</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش قلب</h4><span class="menu-price">10,000 د.ع</span></article>
+                        <article class="menu-card"><h4>شيش لية</h4><span class="menu-price">10,000 د.ع</span></article>
+
+                    </div>
+                </div>
+
+
+                <!-- TANDOOR CHICKEN -->
+                <div class="menu-panel" data-panel="tandoor">
+
+                    <div class="menu-panel-heading">
+                        <h3>دجاج التنور</h3>
+                        <p>نكهة التنور الأصيلة</p>
+                    </div>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card">
+                            <h4>دجاجة تنور - شخصين</h4>
+                            <span class="menu-price">24,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>دجاجة تنور - 3 أشخاص</h4>
+                            <span class="menu-price">27,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نصف دجاجة تنور - شخص واحد</h4>
+                            <span class="menu-price">12,000 د.ع</span>
+                        </article>
+
+                        <article class="menu-card">
+                            <h4>نصف دجاجة تنور - شخصين</h4>
+                            <span class="menu-price">15,000 د.ع</span>
+                        </article>
+
+                    </div>
+                </div>
+
+
+                <!-- MANSAF -->
+                <div class="menu-panel" data-panel="mansaf">
+
+                    <div class="menu-panel-heading">
+                        <h3>المناسف</h3>
+                        <p>ولائم تجمع الأحباب</p>
+                    </div>
+
+                    <h4 class="menu-subheading">مناسف اللحم والدجاج</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>منسف قطعة لحم - شخصين</h4><span class="menu-price">30,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف قطعتين لحم - شخصين</h4><span class="menu-price">50,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف 3 قطع لحم - 4 أشخاص</h4><span class="menu-price">75,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف 4 قطع لحم</h4><span class="menu-price">100,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف 5 قطع لحم</h4><span class="menu-price">125,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف على دجاجة - 3 أشخاص</h4><span class="menu-price">35,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف على نصف دجاجة - شخصين</h4><span class="menu-price">25,000 د.ع</span></article>
+
+                    </div>
+
+                    <h4 class="menu-subheading">مناسف المندي</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>منسف مندي قطعة لحم - شخصين</h4><span class="menu-price">30,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف مندي قطعتين لحم - شخصين</h4><span class="menu-price">50,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف مندي 3 قطع لحم - 4 أشخاص</h4><span class="menu-price">75,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف مندي 4 قطع لحم</h4><span class="menu-price">100,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف مندي 5 قطع لحم</h4><span class="menu-price">125,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف مندي على دجاجة - 3 أشخاص</h4><span class="menu-price">35,000 د.ع</span></article>
+                        <article class="menu-card"><h4>منسف مندي على نصف دجاجة - شخصين</h4><span class="menu-price">25,000 د.ع</span></article>
+
+                    </div>
+
+                    <p class="menu-note">
+                        يضاف 3,000 دينار عند وجود أشخاص إضافيين على الطلبات المحددة.
+                    </p>
+
+                </div>
+
+
+                <!-- COOKING -->
+                <div class="menu-panel" data-panel="cooking">
+
+                    <div class="menu-panel-heading">
+                        <h3>الطبخ والطواجن</h3>
+                        <p>أطباق عراقية بطعم البيت</p>
+                    </div>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>قوزي على التمن</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>قوزي برياني لحم</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>برياني دجاج</h4><div class="menu-prices"><span>شخص واحد: <b>19,000</b></span><span>شخصين: <b>22,000</b></span></div></article>
+                        <article class="menu-card"><h4>دليمية لحم</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>دليمية دجاج</h4><div class="menu-prices"><span>شخص واحد: <b>19,000</b></span><span>شخصين: <b>22,000</b></span></div></article>
+                        <article class="menu-card"><h4>تشريب لحم</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>تشريب دجاج</h4><div class="menu-prices"><span>شخص واحد: <b>19,000</b></span><span>شخصين: <b>22,000</b></span></div></article>
+                        <article class="menu-card"><h4>تشريب قص</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>قص على التمن</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>مندي لحم</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>مندي دجاج</h4><div class="menu-prices"><span>شخص واحد: <b>19,000</b></span><span>شخصين: <b>22,000</b></span></div></article>
+                        <article class="menu-card"><h4>نصف دجاج بالتنور على التمن</h4><div class="menu-prices"><span>شخص واحد: <b>19,000</b></span><span>شخصين: <b>22,000</b></span></div></article>
+                        <article class="menu-card"><h4>هبيط لحم</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>دولمة</h4><div class="menu-prices"><span>شخص واحد: <b>25,000</b></span><span>شخصين: <b>28,000</b></span></div></article>
+                        <article class="menu-card"><h4>ضلوع على تمن ومرق</h4><div class="menu-prices"><span>شخص واحد: <b>27,000</b></span><span>شخصين: <b>30,000</b></span></div></article>
+                        <article class="menu-card"><h4>سمك كاري بالتنور - كيلو</h4><span class="menu-price">17,000 د.ع</span></article>
+
+                    </div>
+
+                    <h4 class="menu-subheading">الإضافات</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>نفر تمن ومرق</h4><span class="menu-price">9,000 د.ع</span></article>
+                        <article class="menu-card"><h4>تشريب بدون</h4><span class="menu-price">5,000 د.ع</span></article>
+                        <article class="menu-card"><h4>دليمية بدون</h4><span class="menu-price">9,000 د.ع</span></article>
+                        <article class="menu-card"><h4>ماعون تمن إضافي</h4><span class="menu-price">5,000 د.ع</span></article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SHAWARMA -->
+                <div class="menu-panel" data-panel="shawarma">
+
+                    <div class="menu-panel-heading">
+                        <h3>الشاورما</h3>
+                        <p>اختار وجبتك المفضلة</p>
+                    </div>
+
+                    <h4 class="menu-subheading">شاورما اللحم</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>نفر شاورما لحم - 4 أشخاص</h4><span class="menu-price">40,000 د.ع</span></article>
+                        <article class="menu-card"><h4>نفر شاورما لحم - شخص واحد</h4><span class="menu-price">40,000 د.ع</span></article>
+                        <article class="menu-card"><h4>نص نفر شاورما لحم - شخصين</h4><span class="menu-price">22,000 د.ع</span></article>
+                        <article class="menu-card"><h4>نص نفر شاورما لحم - شخص واحد</h4><span class="menu-price">20,000 د.ع</span></article>
+
+                    </div>
+
+                    <h4 class="menu-subheading">شاورما الدجاج</h4>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>نفر شاورما دجاج - 4 أشخاص</h4><span class="menu-price">40,000 د.ع</span></article>
+                        <article class="menu-card"><h4>نفر شاورما دجاج - شخص واحد</h4><span class="menu-price">38,000 د.ع</span></article>
+                        <article class="menu-card"><h4>نص نفر شاورما دجاج - شخصين</h4><span class="menu-price">20,000 د.ع</span></article>
+                        <article class="menu-card"><h4>نص نفر شاورما دجاج - شخص واحد</h4><span class="menu-price">18,000 د.ع</span></article>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DRINKS -->
+                <div class="menu-panel" data-panel="drinks">
+
+                    <div class="menu-panel-heading">
+                        <h3>المشروبات</h3>
+                        <p>تكمل متعة وجبتك</p>
+                    </div>
+
+                    <div class="menu-grid">
+
+                        <article class="menu-card"><h4>بيبسي</h4><span class="menu-market-price">حسب سعر السوق</span></article>
+                        <article class="menu-card"><h4>سفن</h4><span class="menu-market-price">حسب سعر السوق</span></article>
+                        <article class="menu-card"><h4>لبن</h4><span class="menu-market-price">حسب سعر السوق</span></article>
+                        <article class="menu-card"><h4>سودا</h4><span class="menu-market-price">حسب سعر السوق</span></article>
+                        <article class="menu-card"><h4>عصير</h4><span class="menu-market-price">حسب سعر السوق</span></article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>حكاية زارزور</h2>
+<p>من عام 1988 ............ والجمر بعده حي</p>
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>تواصل معنا</h2>
+
+                <!-- JavaScript adds the contact buttons here -->
+                <div class="contact-details"></div>
+
+            </div>
+        </section>
+
+
+        <!-- LOCATION -->
+        <section id="location" class="location-section">
+            <div class="container">
+                <h2>موقعنا</h2>
+                <p>زورونا في مطعم زارزور - الفلوجة</p>
+                <a href="https://maps.app.goo.gl/td1hvZrtoufz4X3KA?g_st=iw"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="location-button">
+                    افتح موقعنا على Google Maps
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 ZARZOR. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
